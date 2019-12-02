@@ -1,0 +1,3 @@
+
+
+ let $view = await draw_popup ('my_block_name', data, popup_options)
