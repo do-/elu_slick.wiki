@@ -13,7 +13,9 @@
  */
 
  let $view = await draw_popup ('my_block_name', data) // по-простому
- let $view = await draw_popup ('my_block_name', data, popup_options) // если вдруг нужны спецопции
+
+// let $view = await draw_popup ('my_block_name', data, popup_options) 
+// если вдруг нужны спецопции
 
 </pre>
 
