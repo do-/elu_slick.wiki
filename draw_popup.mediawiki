@@ -9,9 +9,11 @@
     <span width=800 height=600 title="Окошечко">
       ...
     </span>
+
  */
 
- let $view = await draw_popup ('my_block_name', data, popup_options)
+ let $view = await draw_popup ('my_block_name', data) // по-простому
+ let $view = await draw_popup ('my_block_name', data, popup_options) // если вдруг нужны спецопции
 
 </pre>
 
