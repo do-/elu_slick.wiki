@@ -1,3 +1,6 @@
-
+Комбинация из
+* заполнения HTML шаблона (см. [https://github.com/do-/elu.js/wiki/to_fill to_fill] в elu.js) и
+* отображения popup-окна средствами jQueryUI [https://jqueryui.com/dialog/ dialog]
 
  let $view = await draw_popup ('my_block_name', data, popup_options)
+
