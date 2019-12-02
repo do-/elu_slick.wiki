@@ -1,2 +1,4 @@
 API
-* [[draw_popup]]
+* popup-окна
+** [[draw_popup]]
+** [[close_popup]]
