@@ -8,6 +8,7 @@
 
     <span width=800 height=600 title="Окошечко">
       ...
+      <button name=update data-hotkey=Ctrl-Enter>Применить</button>
     </span>
 
  */
@@ -25,3 +26,5 @@
 * по событию <code>dialogclose</code>: 
 ** блокирует обработку события, что предотвращает перехват нажатия <code>Esc</code> на уровне страницы;
 ** не только скрывает popup, но убирает из DOM связанные с ним элементы, что позволяет многократно вызывать <code>draw_popup</code> на одной странице с одинаковыми параметрами без накопления ошибок;
+
+Кроме того, элементы <code>BUTTON</code> верхнего уровня убираются из заполненного HTML-шаблона и преобразуются в соответствующую опцию [https://api.jqueryui.com/dialog/#option-buttons <code>buttons</code>].
