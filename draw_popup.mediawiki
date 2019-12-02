@@ -2,5 +2,20 @@
 * заполнения HTML шаблона (см. [https://github.com/do-/elu.js/wiki/to_fill to_fill] в elu.js) и
 * отображения popup-окна средствами jQueryUI [https://jqueryui.com/dialog/ dialog]
 
+<pre>
+
+ /* my_block_name.html:
+
+    <span width=800 height=600 title="Окошечко">
+      ...
+    </span>
+ */
+
  let $view = await draw_popup ('my_block_name', data, popup_options)
 
+</pre>
+
+В отличие к jQueryUI dialog:
+* устанавливает <code>modal=true</code> по умолчанию (что может быть явно переопределено в <code>popup_options</code>);
+* берёт из предоставленного контейнера не только атрибут <code>title</code> для заголовка, но ещё <code>width</code> и <code>height</code>
+* по событию <code>dialogclose</code> не только скрывает popup, но убирает из DOM связанные с ним элементы, что позволяет многократно вызывать <code>draw_popup</code> на одной странице с одинаковыми параметрами без накопления ошибок.
