@@ -6,7 +6,7 @@
 
   let $form = get_popup ()
 	
-  let data = $form.data ('data') // что было передано draw_popup
-  let record = f.valid_data ()   // что введено в поля формы
+  let data   = $form.data ('data') // что было передано draw_popup
+  let record = f.valid_data ()     // что введено в поля формы
 
 </pre>
