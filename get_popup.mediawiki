@@ -1,0 +1,12 @@
+Возвращает jQuery-объект, соответствующий popup-окну, ранее открытому функцией [[draw_popup]].
+
+Пример:
+
+<pre>
+
+  let $form = get_popup ()
+	
+  let data = $form.data ('data') // что было передано draw_popup
+  let record = f.valid_data ()   // что введено в поля формы
+
+</pre>
