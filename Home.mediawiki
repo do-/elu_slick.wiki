@@ -1,4 +1,6 @@
 API
+* таблицы
+** [[draw_table]]
 * popup-окна
 ** [[draw_popup]]
 ** [[get_popup]]
