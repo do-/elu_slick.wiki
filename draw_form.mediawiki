@@ -1,0 +1,1 @@
+Заполнения HTML шаблона (см. [https://github.com/do-/elu.js/wiki/to_fill to_fill] в elu.js) с инициализацией входящих туда полей ввода и кнопок.
