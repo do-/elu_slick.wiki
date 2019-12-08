@@ -7,7 +7,7 @@ $_DRAW.employee = async function (data) {
 
     $('title').text (data.label)
     
-	let $form = await draw_form ('employee', data)
+    let $form = await draw_form ('employee', data)
     
     return $('main').html ($form)
 
