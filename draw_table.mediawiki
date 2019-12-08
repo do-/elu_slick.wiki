@@ -80,3 +80,6 @@ RESTful API позаимствован у [http://w2ui.com/web/docs/1.5/grid w2g
   voc: data.voc_orgs, 
 }
 </pre>
+
+==Фильтр по столбцу: filter==
+
