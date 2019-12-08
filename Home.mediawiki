@@ -1,6 +1,8 @@
 API
 * общие
 ** [[add_vocabularies]]
+* формы
+** [[draw_form]]
 * таблицы
 ** [[draw_table]]
 * popup-окна
