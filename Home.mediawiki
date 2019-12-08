@@ -1,4 +1,6 @@
 API
+* общие
+** [[add_vocabularies]]
 * таблицы
 ** [[draw_table]]
 * popup-окна
