@@ -106,3 +106,7 @@ elu_slick реализует два стандартных типа фильтр
                 },
             },
 </pre>
+
+Технически это [https://github.com/do-/elu.js/wiki/show_block блоки elu.js] с именами <code>_grid_filter_text</code> и <code>_grid_filter_checkboxes</code> соответственно.
+
+На уровне приложения можно как переопределить их логику, так и реализовать новые типы фильтров: достаточно использовать префикс <code>_grid_filter_</code>.
