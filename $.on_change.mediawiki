@@ -1,0 +1,9 @@
+Расширение jQuery, которое для заданного поля ввода:
+* назначает обработчик события <code>change<code>, на вход которому подаётся значение поля;
+* тут же инициирует его.
+
+<pre>
+$('input[name=login]', $form).on_change (v => 
+  $('#td_roles', $form).css ({display: v == null ? 'none' : 'table-cell'})
+)
+</pre>
