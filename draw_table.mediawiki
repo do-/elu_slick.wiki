@@ -1,0 +1,28 @@
+Создание [https://github.com/6pac/SlickGrid/wiki/ SlickGrid] с некоторыми расширениями.
+
+В отличие от [https://github.com/6pac/SlickGrid/wiki/Slick.Grid#wiki-constructor конструктора SlickGrid], здесь всего один аргумент: объект опций
+
+<pre>
+
+    let grid = $("#grid_insp_plan_lines").draw_table ({
+
+        editable: data._can.edit,
+        // ...прочие скалярные опции
+		
+        columns: [/* см. ниже */].filter (not_off),
+                 
+//      data: [{id: 1, label: 'Один'}]
+          // это для таблиц с фиксированными данными
+
+        src: ['my_type', {search: [{field: 'is_deleted', operator: 'in', value: [0]}]}], 
+          // это для таблиц с подкачкой
+
+        searchInputs: $(".toolbar_filters *").toArray (),
+          // ссылка на поля поиска вне самой таблицы
+
+        onRecordDblClick: (r) => open_tab ('/my_type/' + r.uuid),
+        // ...прочие события
+        
+    })
+
+</pre>
