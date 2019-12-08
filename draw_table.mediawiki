@@ -30,3 +30,9 @@
     let grid = $("#grid_my_type").data ('grid')   
 
 </pre>
+
+=Определения столбцов=
+
+В основном элементы <code>columns<code> имеют такой же формат, как  [https://github.com/6pac/SlickGrid/wiki/Column-Options в SlickGrid]. Расширения перечислены ниже.
+
+==Словарь данных: voc==
