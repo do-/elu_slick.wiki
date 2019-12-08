@@ -1,1 +1,26 @@
-Заполнения HTML шаблона (см. [https://github.com/do-/elu.js/wiki/to_fill to_fill] в elu.js) с инициализацией входящих туда полей ввода и кнопок.
+Заполнения HTML шаблона (см. [https://github.com/do-/elu.js/wiki/to_fill to_fill] в elu.js) с инициализацией режима чтения/редактирования.
+
+Пример:
+
+<pre>
+$_DRAW.employee = async function (data) {
+
+    $('title').text (data.label)
+    
+	let $form = await draw_form ('employee', data)
+    
+    return $('main').html ($form)
+
+}
+</pre>
+
+=Режим чтения/редактирования=
+
+Если шаблон содержит кнопки (BUTTON) с именами <code>edit</code> и <code>cancel</code>, то:
+
+* при первом показе кнопка <code>cancel</code> скрыта, а у всех полей ввода установлен атрибут <code>disabled</code>;
+* при нажатии кнопки <code>edit</code>:
+** сама она скрывается;
+** <code>cancel</code> показывается;
+** <code>disabled</code> убирается;
+* при нажатии кнопки <code>cancel</code> область экрана повторно заполняется исходными данными (текущие значения полей ввода теряются) и принимает первоначальный вид (с атрибутами <code>disabled</code>).
