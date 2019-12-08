@@ -132,3 +132,18 @@ elu_slick реализует два стандартных типа фильтр
             	}
             },
 </pre>
+
+===Slick.Editors.Select===
+
+Отображает во всю клетку (100% высоты и ширины) стандартный HTML-элемент SELECT с набором строк, заданным опцией <code>voc</code> (той же самой, что используется для отображения и фильтрации -- см. выше). Пример:
+
+<pre>
+            {
+            	field: "id_voc_voc_inspection_form", 
+            	name: "Форма", 
+            	width: 1, 
+            	editor: Slick.Editors.Select,
+            	voc: data.voc_inspection_forms,
+            	empty: '[не назначено]',
+            },
+</pre>
