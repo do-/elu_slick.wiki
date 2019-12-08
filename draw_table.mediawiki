@@ -1,10 +1,10 @@
 Создание [https://github.com/6pac/SlickGrid/wiki/ SlickGrid] с некоторыми расширениями.
 
-В отличие от [https://github.com/6pac/SlickGrid/wiki/Slick.Grid#wiki-constructor конструктора SlickGrid], здесь всего один аргумент: объект опций
+В отличие от [https://github.com/6pac/SlickGrid/wiki/Slick.Grid#wiki-constructor конструктора SlickGrid], здесь всего один аргумент: тот, который в оригинале называется <code>options</code>. Переменные <code>columns</code> и <code>data</code> вставлены туда как компоненты, а <code>container</code>, наоборот, вынесен, поскольку <code>draw_table</code> реализована как расширение jQuery.
 
 <pre>
 
-    let grid = $("#grid_insp_plan_lines").draw_table ({
+    let grid = $("#grid_my_type").draw_table ({
 
         editable: data._can.edit,
         // ...прочие скалярные опции
@@ -24,5 +24,9 @@
         // ...прочие события
         
     })
+
+// ... и далее этот объект можно получить так:
+
+    let grid = $("#grid_my_type").data ('grid')   
 
 </pre>
