@@ -3,6 +3,7 @@ API
 ** [[add_vocabularies]]
 * формы
 ** [[draw_form]]
+*** [[$.on_change]]
 * таблицы
 ** [[draw_table]]
 * popup-окна
