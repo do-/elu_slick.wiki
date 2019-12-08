@@ -83,3 +83,26 @@ RESTful API позаимствован у [http://w2ui.com/web/docs/1.5/grid w2g
 
 ==Фильтр по столбцу: filter==
 
+При вызове <code>draw_grid</code> для каждого столбца можно определить локальный фильтр: тогда в соответствующей клетке первой строки таблицы отобразится поле поиска, как в MS Excel. Это имеет смысл для таблиц с динамической подкачкой: установленные значения фильтров включаются в <code>postData</code>, после чего набор данных перезагружается AJAX-запросом.
+
+elu_slick реализует два стандартных типа фильтров: <code>text</code> и <code>checkboxes</code>
+<pre>
+            {
+                field: "subject",
+                name: "Тема",
+                width: 100,
+                sortable: true,
+                filter: {type: 'text', title: '[Все темы]'},
+            },
+            {
+                field: "uuid_organization_customer",
+                name: "Заказчик",
+                width: 100,
+                voc: data.vw_contract_customers,
+                filter: {
+                    type: 'checkboxes',
+                    title: 'Заказчик',
+//                    items: data.vw_contract_customers.items, // можно не указывать -- используется voc
+                },
+            },
+</pre>
