@@ -36,3 +36,15 @@
 В основном элементы <code>columns</code> имеют такой же формат, как  [https://github.com/6pac/SlickGrid/wiki/Column-Options в SlickGrid]. Расширения перечислены ниже.
 
 ==Словарь данных: voc==
+
+Если значения поля таблицы -- коды в справочнике, предварительно обработанном [[add_vocabularies]], а показывать требуется соответствующие поля <code>label</code> из словаря, то вместо вместо написания <code>formatter'а</code> по месту можно указать сам словарь:
+
+<pre>
+{
+  field: "id_voc_org", 
+  name: "Организация", 
+  width: 100, 
+  sortable: true, 
+  voc: data.voc_orgs, 
+}
+</pre>
