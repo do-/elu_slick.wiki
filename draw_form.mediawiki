@@ -1,4 +1,4 @@
-Заполнения HTML шаблона (см. [https://github.com/do-/elu.js/wiki/to_fill to_fill] в elu.js) с инициализацией режима чтения/редактирования.
+Заполнение HTML-шаблона (см. [https://github.com/do-/elu.js/wiki/to_fill to_fill] в elu.js) с инициализацией режима чтения/редактирования.
 
 Пример:
 
@@ -26,3 +26,5 @@ $_DRAW.employee = async function (data) {
 ** <code>cancel</code> показывается;
 ** <code>disabled</code> убирается;
 * при нажатии кнопки <code>cancel</code> область экрана повторно заполняется исходными данными (текущие значения полей ввода теряются) и принимает первоначальный вид (с атрибутами <code>disabled</code>).
+
+Если хотя бы одна из кнопок <code>edit</code>/<code>cancel</code> отсутствует, описанные действия не производятся.
