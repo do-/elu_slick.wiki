@@ -14,6 +14,8 @@ $_DRAW.employee = async function (data) {
 }
 </pre>
 
+См. также: [[$.on_change]].
+
 =Режим чтения/редактирования=
 
 Если шаблон содержит кнопки (BUTTON) с именами <code>edit</code> и <code>cancel</code>, то:
