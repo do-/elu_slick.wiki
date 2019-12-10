@@ -22,9 +22,12 @@
 
 В отличие к jQueryUI dialog:
 * устанавливает <code>modal=true</code> по умолчанию (что может быть явно переопределено в <code>popup_options</code>);
-* берёт из предоставленного контейнера не только атрибут <code>title</code> для заголовка, но ещё <code>width</code> и <code>height</code>
+* помимо атрибута <code>title</code> для заголовка, берёт из предоставленного контейнера:
+** атрибуты 
+*** <code>width</code> 
+*** <code>height</code>
+*** <code>noresize</code> (при котором ставит <code>[https://api.jqueryui.com/dialog/#option-resizable resizable]: false</code>)
+** элементы <code>BUTTON</code> верхнего уровня — они убираются из заполненного HTML-шаблона и преобразуются в соответствующую опцию [https://api.jqueryui.com/dialog/#option-buttons <code>buttons</code>]
 * по событию <code>dialogclose</code>: 
 ** блокирует обработку события, что предотвращает перехват нажатия <code>Esc</code> на уровне страницы;
 ** не только скрывает popup, но убирает из DOM связанные с ним элементы, что позволяет многократно вызывать <code>draw_popup</code> на одной странице с одинаковыми параметрами без накопления ошибок;
-
-Кроме того, элементы <code>BUTTON</code> верхнего уровня убираются из заполненного HTML-шаблона и преобразуются в соответствующую опцию [https://api.jqueryui.com/dialog/#option-buttons <code>buttons</code>].
