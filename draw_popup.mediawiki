@@ -26,7 +26,7 @@
 ** атрибуты 
 *** <code>width</code> 
 *** <code>height</code>
-*** <code>noresize</code> (при котором ставит <code>[https://api.jqueryui.com/dialog/#option-resizable resizable]: false</code>)
+*** <code>noresize</code> (при котором ставит [https://api.jqueryui.com/dialog/#option-resizable <code>resizable</code>]<code>: false</code>)
 ** элементы <code>BUTTON</code> верхнего уровня — они убираются из заполненного HTML-шаблона и преобразуются в соответствующую опцию [https://api.jqueryui.com/dialog/#option-buttons <code>buttons</code>]
 * по событию <code>dialogclose</code>: 
 ** блокирует обработку события, что предотвращает перехват нажатия <code>Esc</code> на уровне страницы;
