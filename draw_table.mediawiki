@@ -132,6 +132,37 @@ SlickGrid можно использовать в качестве поля ед�
 
 Здесь используется стандартная для SlickGrid возможность задать HTML-шаблон отображения клетки. В результате первый столбец будет содержать радио-кнопки, значения которых можно получать стандартным образом: например, функцией [[$.valid_data]].
 
+===checkbox===
+
+С галочками аналогичный фокус может пройти только если все строки таблицы видны одновременно, то есть она не допускает прокрутки. Скрывшиеся за горизонтом клетки SlickGrid оперативно удаляет из DOM — вместе со значениями полей, если они там есть.
+
+Для полноценного множественного выбора необходимо, чтобы проект были добавлены <code>slick.rowselectionmodel.js</code> и <code>slick.checkboxselectcolumn.js</code> — тогда можно определить столбец 
+
+<pre>
+{
+   //  hideInColumnTitleRow: true, — обычно имеет смысл
+  class: Slick.CheckboxSelectColumn, 
+   // `class` — опция, добавленная в elu_click: класс объекта, который станет описанием столбца
+   // Slick.CheckboxSelectColumn — определен в `slick.checkboxselectcolumn.js`
+   //   Slick.RowSelectionModel явно создавать не надо — draw_table делает это самостоятельно
+},
+</pre>
+
+и далее устанавливать выбранное множество <code>ids</code> следующим образом
+
+<pre>
+  let idx  = {}; for (let id of ids) idx [id] = 1
+  let rows = []; for (let i = 0; i < data.length; i ++) if (idx [data [i].id]) rows.push (i)
+  grid.setSelectedRows (rows)
+</pre>
+
+а получать его — так:
+
+<pre>
+  let grid = $("#grid_options").data ('grid')
+  let ids = grid.getSelectedRows ().map (i => grid.getDataItem (i).id)
+</pre>
+
 ==Поля редактирования==
 
 Для таблиц с установленной опцией <code>editable</code> нижеописанные поля можно применять без подключения каких-либо дополнений.
