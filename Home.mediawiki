@@ -4,6 +4,7 @@ API
 * формы
 ** [[draw_form]]
 *** [[$.on_change]]
+*** [[$.valid_data]]
 * таблицы
 ** [[draw_table]]
 * popup-окна
