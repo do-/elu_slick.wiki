@@ -21,7 +21,9 @@
 </pre>
 
 В отличие к jQueryUI dialog:
-* устанавливает <code>modal=true</code> по умолчанию (что может быть явно переопределено в <code>popup_options</code>);
+* устанавливает по умолчанию (что может быть явно переопределено в <code>popup_options</code>):
+** <code>modal=true</code>;
+** <code>dialogClass</code> — имя блока (в данном примере <code>my_block_name</code>);
 * помимо атрибута <code>title</code> для заголовка, берёт из предоставленного контейнера:
 ** атрибуты 
 *** <code>width</code> 
