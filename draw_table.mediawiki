@@ -87,8 +87,22 @@ RESTful API позаимствован у [http://w2ui.com/web/docs/1.5/grid w2g
 
 При вызове <code>draw_grid</code> для каждого столбца можно определить локальный фильтр: тогда в соответствующей клетке первой строки таблицы отобразится поле поиска, как в MS Excel. Это имеет смысл для таблиц с динамической подкачкой: установленные значения фильтров включаются в <code>postData</code>, после чего набор данных перезагружается AJAX-запросом.
 
-elu_slick реализует два стандартных типа фильтров: <code>text</code> и <code>checkboxes</code>
+elu_slick реализует три стандартных типа фильтров: 
+* <code>text</code> (поле поиска в верхней клетке), 
+* <code>dates</code> (popup выбора вилки дат) и 
+* <code>checkboxes</code> (popup с множественным выбором в таблице словарных записей)
+
 <pre>
+            {
+                field: "dt",
+                name: "Дата",
+                width: 100,
+                sortable: true,
+                filter: {type: 'dates', title: '[Все даты]', 
+                  dt_from: 'YYYY-MM-01', // предлагается начало месяца
+                  dt_to:   'YYYY-MM-DD', // предлагается текущая дата
+                },
+            },
             {
                 field: "subject",
                 name: "Тема",
@@ -109,7 +123,7 @@ elu_slick реализует два стандартных типа фильтр
             },
 </pre>
 
-Технически это [https://github.com/do-/elu.js/wiki/show_block блоки elu.js] с именами <code>_grid_filter_text</code> и <code>_grid_filter_checkboxes</code> соответственно.
+Технически это [https://github.com/do-/elu.js/wiki/show_block блоки elu.js] с именами <code>_grid_filter_dates</code>, <code>_grid_filter_text</code> и <code>_grid_filter_checkboxes</code> соответственно.
 
 На уровне приложения можно как переопределить их логику, так и реализовать новые типы фильтров: достаточно использовать префикс <code>_grid_filter_</code>.
 
