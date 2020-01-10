@@ -264,12 +264,14 @@ SlickGrid можно использовать в качестве поля ед�
       grid_selected.moveDataTo (grid_available, {rows: [a.row]})
     }        
   })
-<pre>
+</pre>
 
 Вообще в качестве <code>rows</code> можно указать массив из произвольного числа номеров строк. Но если требуется множественность, скорее всего, речь идёт о списке отмеченных строк (<code>getSelectedRows ()</code>). В таком случае удобнее воспользоваться специальным методом <code>moveSelectedDataTo ()</code>:
 
+<pre>
   $_DO.add_user_peers = async function () {
     $('#grid_available').data ('grid')
       .moveSelectedDataTo (
         $('#grid_selected').data ('grid'))
   }
+</pre>
