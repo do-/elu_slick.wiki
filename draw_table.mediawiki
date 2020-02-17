@@ -93,34 +93,39 @@ elu_slick реализует три стандартных типа фильтр
 * <code>checkboxes</code> (popup с множественным выбором в таблице словарных записей)
 
 <pre>
-            {
-                field: "dt",
-                name: "Дата",
-                width: 100,
-                sortable: true,
-                filter: {type: 'dates', title: '[Все даты]', 
-                  dt_from: 'YYYY-MM-01', // предлагается начало месяца
-                  dt_to:   'YYYY-MM-DD', // предлагается текущая дата
-                },
-            },
-            {
-                field: "subject",
-                name: "Тема",
-                width: 100,
-                sortable: true,
-                filter: {type: 'text', title: '[Все темы]'},
-            },
-            {
-                field: "uuid_organization_customer",
-                name: "Заказчик",
-                width: 100,
-                voc: data.vw_contract_customers,
-                filter: {
-                    type: 'checkboxes',
-                    title: 'Заказчик',
-//                    items: data.vw_contract_customers.items, // можно не указывать -- используется voc
-                },
-            },
+  {
+      field: "dt",
+      name: "Дата",
+      width: 100,
+      sortable: true,
+      filter: {type: 'dates', title: '[Все даты]', 
+        dt_from: 'YYYY-MM-01', // предлагается начало месяца
+        dt_to:   'YYYY-MM-DD', // предлагается текущая дата
+      },
+  },
+  {
+      field: "subject",
+      name: "Тема",
+      width: 100,
+      sortable: true,
+      filter: {
+        type: 'text', 
+        title: '[Все темы]',
+        op: 'begins', // по умолчанию 'contains'
+      },
+  },
+  {
+      field: "uuid_organization_customer",
+      name: "Заказчик",
+      width: 100,
+      voc: data.vw_contract_customers,
+      filter: {
+          type: 'checkboxes',
+          title: 'Заказчик',
+//        items: data.vw_contract_customers.items,
+//          можно не указывать, если есть voc
+      },
+  },
 </pre>
 
 Технически это [https://github.com/do-/elu.js/wiki/show_block блоки elu.js] с именами <code>_grid_filter_dates</code>, <code>_grid_filter_text</code> и <code>_grid_filter_checkboxes</code> соответственно.
