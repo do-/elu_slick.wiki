@@ -2,7 +2,7 @@
 
 В отличие от [https://github.com/6pac/SlickGrid/wiki/Slick.Grid#wiki-constructor конструктора SlickGrid], здесь всего один аргумент: тот, который в оригинале называется <code>options</code>. Переменные <code>columns</code> и <code>data</code> вставлены туда как компоненты, а <code>container</code>, наоборот, вынесен, поскольку <code>draw_table</code> реализована как расширение jQuery.
 
-Что же касается <code>options</code>, для некоторых из них изменены значения по умолчанию:
+Что же касается оригинальных <code>options</code>, для некоторых из них изменены значения по умолчанию:
 
 <table>
   <tr>
