@@ -6,21 +6,25 @@
 
 <table>
   <tr>
-    <td><code>enableTextSelectionOnCells</code>
-    <td><code>true</code>
-    <td>Текст, который нельзя выделить -- это очень неприятно. Особенно в таблицах.
+    <td><code>enableTextSelectionOnCells</code></td>
+    <td><code>true</code></td>
+    <td>Текст, который нельзя выделить -- это очень неприятно. Особенно в таблицах.</td>
+  </tr>
   <tr>
-    <td><code>autoEdit</code>
-    <td><code>false</code>
-    <td>Ещё один мощный источник раздражения
+    <td><code>autoEdit</code></td>
+    <td><code>false</code></td>
+    <td>Ещё один мощный источник раздражения</td>
+  </tr>
   <tr>
-    <td><code>enableCellNavigation</code>
-    <td><code>true</code>
-    <td>Интересно, зачем вообще запрещать такую вещь. Тем более по умолчанию.
+    <td><code>enableCellNavigation</code></td>
+    <td><code>true</code></td>
+    <td>Интересно, зачем вообще запрещать такую вещь. Тем более по умолчанию.</td>
+  </tr>
   <tr>
-    <td><code>forceFitColumns</code>
-    <td><code>true</code>
-    <td>Не прописывать же ширину каждого столбца. И, да, это засоряет консоль непрерывными напоминаниями, о том, что надо использовать не <code>forceFitColumns</code>, а <code>autosizeColsMode</code>. Кто разберётся с тем, как добиться его работоспособности -- просьба прислать pull request.
+    <td><code>forceFitColumns</code></td>
+    <td><code>true</code></td>
+    <td>Не прописывать же ширину каждого столбца. И, да, это засоряет консоль непрерывными напоминаниями, о том, что надо использовать не <code>forceFitColumns</code>, а <code>autosizeColsMode</code>. Кто разберётся с тем, как добиться его работоспособности -- просьба прислать pull request.</td>
+  </tr>
 </table>
 
 <pre>
