@@ -27,7 +27,8 @@
 <pre>
   [
     {id: 1, label: "one"},
-    {id: 2, label: "two"},
+    {id: 2, label: "two", is_deleted: "1"},
+    {id: 3, label: "three"},
     ...
     {id: 10, label: "ten"},
   ]
@@ -39,7 +40,7 @@
   {
     items: [
       {id: 1, text: "one"},
-      {id: 2, text: "two"},
+      {id: 3, label: "three"},
       ...
       {id: 10, text: "ten"},
     ],
@@ -52,3 +53,5 @@
 Таким образом, после обработки поля <code>voc_some_thing</code> для <code>list</code> и enum <code>w2ui</code> можно использовать <code>data.voc_some_thing.items</code>. 
 
 Кроме того, для каждого значения <code>id</code> данного справочника соответствующую надпись можно получить как <code>data.voc_some_thing [id]</code>.
+
+Массив <code>items</code> фильтруется: записи с <code>is_deleted=1</code> не попадают в выборку. Однако их id в корневом объекте. Таким образом, например, <code>SELECT</code>, построенный по <code>items</code>, будет показывать только актуальные строки, однако словарь ключей-значений можно использовать для показа записей, ссылающихся на удалённые словарные элементы.
