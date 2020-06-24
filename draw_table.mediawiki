@@ -131,21 +131,12 @@ RESTful API позаимствован у [http://w2ui.com/web/docs/1.5/grid w2g
 
 Значение <code>rowHeight</code> — определённое явно или вычисленное из CSS — умножается на максимум <code>rows</code> по всем столбцам. Например, если у одной колонки указан <code>rows: 2</code>, а у другой <code>rows: 5</code>, то в результате все строки таблицы будут иметь упятерённую высоту.
 
-И в <code><div class=slick-cell></code> каждой клетки столбца с <code>rows > 1</code> добавляется CSS-класс <code>wrap</code>. На уровне приложения рекомендуется добавить в LESS
+И в <code><div class=slick-cell></code> каждой клетки столбца с <code>rows > 1</code> добавляется CSS-класс <code>wrap</code>. На уровне приложения рекомендуется добавить в CSS
 
 <pre>
-
-  .slick-row {
-    height: /*в соответствии с дизайном*/px;
-    &.even, &.odd {
-      height: inherit; 
-    }
-  }
-
   .slick-cell.wrap {
     white-space: normal
   }
-
 </pre>
 
 ==Словарь данных: voc==
