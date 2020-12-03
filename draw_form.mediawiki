@@ -7,7 +7,7 @@ $_DRAW.employee = async function (data) {
 
     $('title').text (data.label)
     
-    let $form = await draw_form ('employee', data)
+    let $form = await draw_form ('employee', data, {is_confirm_unload: 1})
     
     return $('main').html ($form)
 
@@ -25,6 +25,10 @@ $_DRAW.employee = async function (data) {
 ** сама она скрывается;
 ** <code>cancel</code> показывается;
 ** <code>disabled</code> убирается;
-* при нажатии кнопки <code>cancel</code> область экрана повторно заполняется исходными данными (текущие значения полей ввода теряются) и принимает первоначальный вид (с атрибутами <code>disabled</code>).
+** если установлена опция <code>is_confirm_unload</code>, то устанавливается <code>window.onbeforeunload</code>, предотвращающий уход со страницы без сохранения данных;
+* при нажатии кнопки <code>cancel</code> 
+** область экрана повторно заполняется исходными данными (текущие значения полей ввода теряются) 
+** и принимает первоначальный вид (с атрибутами <code>disabled</code>)
+** а <code>window.onbeforeunload</code>, если был установлен, снимается.
 
 Если хотя бы одна из кнопок <code>edit</code>/<code>cancel</code> отсутствует, описанные действия не производятся.
