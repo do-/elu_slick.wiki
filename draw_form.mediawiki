@@ -25,7 +25,7 @@ $_DRAW.employee = async function (data) {
 ** сама она скрывается;
 ** <code>cancel</code> показывается;
 ** <code>disabled</code> убирается;
-** если установлена опция <code>is_confirm_unload</code>, то устанавливается [https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers/onbeforeunload <code>window.onbeforeunload</code>], предотвращающий уход со страницы без сохранения данных;
+** если установлена опция <code>is_confirm_unload</code>, то устанавливается [https://developer.mozilla.org/en-US/docs/Web/API/WindowEventHandlers/onbeforeunload <code>window.onbeforeunload</code>], предотвращающий уход со страницы без сохранения данных, если содержимое хотя бы одного поля было изменено;
 * при нажатии кнопки <code>cancel</code> 
 ** область экрана повторно заполняется исходными данными (текущие значения полей ввода теряются) 
 ** и принимает первоначальный вид (с атрибутами <code>disabled</code>)
